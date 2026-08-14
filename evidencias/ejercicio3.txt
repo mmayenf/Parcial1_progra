@@ -1,0 +1,20 @@
+--- Usuarios ---
+Usuario(#1, Juan Perez, rol=requester)
+Usuario(#2, Ana Gomez, rol=technician)
+
+--- Asignacion de tecnico ---
+Ticket(#1, No enciende impresora, cat=Hardware, prio=High, solicitante=Juan Perez, tecnico=Ana Gomez, estado=Open)
+
+--- Intento de asignar tecnico invalido (usuario1 no es technician) ---
+Error: Juan Perez no tiene rol 'technician'.
+
+--- Cambio de estado valido ---
+Ticket(#1, No enciende impresora, cat=Hardware, prio=High, solicitante=Juan Perez, tecnico=Ana Gomez, estado=In Progress)
+
+--- Intento de estado no permitido ---
+Error: estado 'Pausado' no es valido. Use uno de ['Open', 'In Progress', 'Resolved', 'Closed', 'Cancelled'].
+
+--- Listado final de tickets ---
+Ticket(#1, No enciende impresora, cat=Hardware, prio=High, solicitante=Juan Perez, tecnico=Ana Gomez, estado=In Progress)
+Ticket(#2, Error de login, cat=Software, prio=Medium, solicitante=Juan Perez, tecnico=Sin asignar, estado=Open)
+Ticket(#3, Red lenta en laboratorio, cat=Network, prio=Critical, solicitante=Juan Perez, tecnico=Sin asignar, estado=Open)
