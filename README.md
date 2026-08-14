@@ -3,11 +3,6 @@
 Preparación previa al Primer Parcial - Programación II.
 Todos los programas se ejecutan con `python nombre_archivo.py` desde la terminal integrada de Visual Studio Code, usando Python 3 estándar y almacenamiento en memoria (sin librerías externas ni base de datos).
 
-> Nota: las capturas de este README se generaron ejecutando cada script en
-> terminal. Sustitúyelas por tus propias capturas de pantalla de VS Code
-> (`Ctrl+Shift+M` o el botón de Run) antes de entregar, tal como pide el
-> enunciado.
-
 ---
 
 ## Ejercicio 1. Registro de un ticket por consola (Semana 1)
@@ -25,7 +20,7 @@ registro en un diccionario con `status = "Open"`.
 ```
 $ python 01_registro_ticket.py
 ```
-Ver salida completa en [`evidencias/ejercicio1.txt`](evidencias/ejercicio1.txt).
+![Ejercicio 1](evidencias/ejercicio1.png)
 
 ---
 
@@ -45,7 +40,7 @@ mayúsculas/minúsculas. Incluye `if __name__ == "__main__":`.
 ```
 $ python 02_menu_helpdesk.py
 ```
-Ver salida completa en [`evidencias/ejercicio2.txt`](evidencias/ejercicio2.txt).
+![Ejercicio 2](evidencias/ejercicio2.png)
 
 ---
 
@@ -66,7 +61,7 @@ un intento de estado no permitido (`Pausado`, rechazado).
 ```
 $ python 03_modelos.py
 ```
-Ver salida completa en [`evidencias/ejercicio3.txt`](evidencias/ejercicio3.txt).
+![Ejercicio 3](evidencias/ejercicio3.png)
 
 ---
 
@@ -89,7 +84,7 @@ artículos del técnico.
 ```
 $ python 04_modelos_base.py
 ```
-Ver salida completa en [`evidencias/ejercicio4.txt`](evidencias/ejercicio4.txt).
+![Ejercicio 4](evidencias/ejercicio4.png)
 Diagrama renderizado con la extensión PlantUML en VS Code a partir de
 `04_modelo_helpdesk.puml`.
 
@@ -115,4 +110,4 @@ python main.py
 registrar ticket, asignarlo, cambiar su estado a `In Progress` y listarlo —
 ejecutado desde `05_helpdesk_app` sin errores de importación.
 
-Ver salida completa en [`evidencias/ejercicio5.txt`](evidencias/ejercicio5.txt).
+![Ejercicio 5](evidencias/ejercicio5.png)
