@@ -1,0 +1,23 @@
+
+=== HelpDesk EDU ===
+1. Ejecutar flujo de demostracion
+2. Listar tickets
+3. Salir
+Seleccione una opcion: Ticket creado: Ticket(#1, No enciende impresora, Hardware, High, tecnico=Sin asignar, estado=Open)
+Despues de asignar tecnico: Ticket(#1, No enciende impresora, Hardware, High, tecnico=Ana Gomez, estado=Open)
+Despues de cambiar estado: Ticket(#1, No enciende impresora, Hardware, High, tecnico=Ana Gomez, estado=In Progress)
+
+--- Listado de tickets ---
+Ticket(#1, No enciende impresora, Hardware, High, tecnico=Ana Gomez, estado=In Progress)
+
+=== HelpDesk EDU ===
+1. Ejecutar flujo de demostracion
+2. Listar tickets
+3. Salir
+Seleccione una opcion: Ticket(#1, No enciende impresora, Hardware, High, tecnico=Ana Gomez, estado=In Progress)
+
+=== HelpDesk EDU ===
+1. Ejecutar flujo de demostracion
+2. Listar tickets
+3. Salir
+Seleccione una opcion: Saliendo...
