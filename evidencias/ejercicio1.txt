@@ -1,0 +1,7 @@
+=== Registro de ticket (HelpDesk EDU) ===
+Numero de ticket: Error: el numero de ticket debe ser un entero. Intente de nuevo.
+Numero de ticket: Solicitante: Titulo: Descripcion: Categoria ['General', 'Hardware', 'Software', 'Network']: Prioridad ['Low', 'Medium', 'High', 'Critical']: 
+--- Resumen del ticket ---
+#123 | Impresora no enciende | Hardware | Prioridad: High | Estado: Open | Solicitante: Juan Perez
+Descripcion: Se reinicia sola al imprimir
+
