@@ -1,0 +1,46 @@
+@startuml
+class User {
+  -id: int
+  -nombre: str
+  -email: str
+  -rol: str
+  +cambiar_rol(nuevo_rol)
+}
+
+class Ticket {
+  -id: int
+  -titulo: str
+  -categoria: str
+  -prioridad: str
+  -status: str
+  +cambiar_estado(nuevo_estado)
+  +asignar_tecnico(tecnico)
+}
+
+class Comment {
+  -id: int
+  -texto: str
+  -fecha: str
+  +editar(texto_nuevo)
+}
+
+class History {
+  -id: int
+  -evento: str
+  -fecha: str
+  +registrar(evento)
+}
+
+class Article {
+  -id: int
+  -titulo: str
+  -contenido: str
+  +publicar()
+}
+
+User "1" -- "0..*" Ticket : solicita >
+User "0..1" -- "0..*" Ticket : atiende como tecnico >
+Ticket "1" *-- "0..*" Comment
+Ticket "1" *-- "0..*" History
+User "1" -- "0..*" Article : escribe >
+@enduml
