@@ -1,0 +1,68 @@
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: Solicitante: Titulo: Categoria ['General', 'Hardware', 'Software', 'Network']: Prioridad ['Low', 'Medium', 'High', 'Critical']: Ticket #1 registrado correctamente.
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: Solicitante: Titulo: Categoria ['General', 'Hardware', 'Software', 'Network']: Prioridad ['Low', 'Medium', 'High', 'Critical']: Ticket #2 registrado correctamente.
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: Solicitante: Titulo: Categoria ['General', 'Hardware', 'Software', 'Network']: Prioridad ['Low', 'Medium', 'High', 'Critical']: Ticket #3 registrado correctamente.
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: 
+--- Lista de tickets ---
+#1 | No prende | Hardware | High | Open | Juan Perez
+#2 | Error de login | Software | Medium | Open | Maria Lopez
+#3 | Red lenta | Network | Critical | Open | Juan Perez
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: Nombre del solicitante a buscar: 
+--- Tickets de juan perez ---
+#1 | No prende | High | Open
+#3 | Red lenta | Critical | Open
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: 
+--- Resumen por prioridad ---
+Low: 0
+Medium: 1
+High: 1
+Critical: 1
+
+=== Menu HelpDesk EDU ===
+1. Registrar ticket
+2. Listar tickets
+3. Buscar por solicitante
+4. Resumen por prioridad
+5. Salir
+Seleccione una opcion: Saliendo del sistema. Hasta luego.
