@@ -1,0 +1,5 @@
+Articulo 'Como reiniciar la impresora' publicado por Ana Gomez.
+Ticket(#1, No enciende impresora, estado=In Progress)
+Comentarios: ['Comment(#1, Revisando cable de poder)']
+Historial: ['History(#1, Estado -> In Progress)']
+Articulos de Ana Gomez: ['Article(#1, Como reiniciar la impresora)']
